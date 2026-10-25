@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Battambang&display=swap');
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: 'Battambang';
+}
+
+.box{
+    width: 500px;
+    height: 290px;
+    margin: 30px auto;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.box img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.box .dark{
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.25);
+    position: absolute;
+    top: 0;
+    left: 0;
+    transition:all 0.3s ease;
+}
+.box .dark-hover{
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.25);;
+    position: absolute;
+    top:0;
+    left:0;
+    transition: all 0.3s ease-in-out;
+    opacity:0;
+}
+.box:hover .dark-hover{
+    opacity: 1;
+}
+.box h2{
+    color: #fff;
+    position: absolute;
+    padding-inline: 10px;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    -webkit-box-orient: vertical;
+    top:40%;
+    line-height :1.5;
+    transition: all 0.3s ease-in-out;
+}
+.box:hover h2{
+    top:20%;
+    color: red;
+}
+.box p{
+    color: #fff;
+    position: absolute;
+    padding-inline: 10px;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    -webkit-box-orient: vertical;
+    top:100%;
+    line-height :1.5;
+    opacity: 0;
+    transition: all 0.3s ease-in-out;
+}
+.box:hover p{
+    top:62%;
+    opacity:1;
+}
+.box .category{
+    font-weight: bold;
+    position: absolute;
+    top: 10px;
+    left: 0;
+    padding: 2px 15px;
+    padding-right:30px;
+    color: white;
+    background-color: rgb(139, 139, 20);
+    clip-path: polygon(0 0,84% 0,100% 100%, 0% 100%);
+}
+.box .date{
+    position: absolute;
+    bottom: 0;
+    padding:15px 10px;
+    color:#fff;
+    font-size: 14px;
+}

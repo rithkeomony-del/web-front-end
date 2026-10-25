@@ -1,0 +1,33 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+.mainbox{
+    width : 800px;
+    height: 350px;
+    margin : 15px auto;
+    border-radius: 25px;
+    display :flex;
+    overflow: hidden;
+}
+.blue{
+    background-color:rgb(43, 122, 214);
+    height : 100%;
+    width : 200px;
+}
+.green{
+    background-color:rgb(23, 216, 23);
+    height : 100%;
+    width : 200px;
+}
+.yellow{
+    background-color:rgb(251, 251, 0);
+    height : 100%;
+    width : 200px;
+}
+.red{
+    background-color:red;
+    height : 100%;
+    width : 200px;
+}

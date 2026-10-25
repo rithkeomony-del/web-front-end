@@ -1,0 +1,33 @@
+*{
+    margin :0;
+    padding : 0;
+    box-sizing: border-box;
+}
+h1{
+    margin-top;
+}
+table{
+    margin : 15px auto;
+    width : 40% ;
+    border-collapse: collapse;
+}
+table tr {
+    transition : 0.5s;
+    color : white;
+    cursor: pointer;
+}
+table tr th,td{
+    padding : 10px;
+}
+table tr:nth-child(even){
+    background-color: aqua;
+}
+table tr:nth-child(odd){
+    background-color: greenyellow;
+}
+table tr:hover{
+    background-color: red;
+}
+table tr:first-child{
+    background-color: crimson;
+}

@@ -1,0 +1,98 @@
+*{
+    margin: 0;
+    padding : 0;
+    box-sizing: border-box;
+}
+.mainbox{
+    background-color: white;
+    width : 1000px;
+    height: 800;
+    margin : 20px auto;
+    padding : 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;   
+}
+.header{
+    background-color: rgb(66, 63, 81);
+    color: white;
+    text-align : center;
+    padding :10px;
+    width : 100%;
+    
+}
+.menu{
+    background-color: brown;
+    padding : 10px;
+    height : 50px;
+}
+.menu ul{
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+}
+.menu ul li {
+    font-size: 13px;
+    text-align: center;
+    color : white;
+    padding: 10px;
+    margin-bottom: 3px;
+}
+.body{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    text-align: center;
+    width : 1000px;
+    height: 303px;
+}
+.section{
+    width : 350px;
+    height: 300px;
+}
+.s{
+    background: teal;
+    color: white;
+    margin-right: 3px;
+    margin-bottom: 3px;
+    margin-top: 3px;
+    width: 350px;
+    height: 49%;
+    text-align: center;
+    padding-top :60px;
+}
+.content {
+  width : 330px;
+  height: 300px;
+  justify-content: space-between;
+}
+.c {
+  background: maroon;
+  margin :3px;
+  color: white;
+  width : 100px;
+  height: 49%;
+  text-align: center;
+  padding-top :55px;
+}
+
+.box {
+  width : 2500px;
+  height: 300px;
+  justify-content: space-between;
+}
+.b {
+  background: blue;
+  color: white;
+  margin-top: 3px;
+  width : 313px;
+  height : 27px;
+  text-align: center;
+  padding :4px;
+}
+.footer {
+  background: purple;
+  color: white;
+  text-align: center;
+  padding-top :20px ;
+}

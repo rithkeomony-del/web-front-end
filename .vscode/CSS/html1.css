@@ -1,0 +1,38 @@
+*{
+    margin :0;
+    padding : 0;
+    box-sizing: border-box;
+}
+.box{
+    padding : 15px;
+    color : whitesmoke;
+}
+.main-box{
+    width : 700px;
+    border : 4px solid black;
+    margin : 15px auto;
+    border-radius: 10px;
+    overflow : hidden;
+}
+.main-box .box1{
+    background-color: crimson;
+}
+.main-box .box2{
+    background-color:  green;
+}
+.main-box .content{
+    width : 100%;
+    background-color: blue;
+}
+.main-box .box3{
+    width :100%;
+    background-color: rgb(184, 120, 24);
+}
+.main-box .box3 .box-in {
+    width :100%;
+    background-color: purple;
+    border : 2px solid red;
+}
+.main-box .box3 .box-in ul {
+    list-style-type:none;
+}
